@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORBWARDEN — Guard the Prism Core</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05060f; height: 100%; overflow: hidden; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100vh; }
+  canvas { background: #0a0d24; box-shadow: 0 0 60px rgba(64, 224, 255, 0.25); cursor: crosshair; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game-canvas" width="1280" height="800"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
